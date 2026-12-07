@@ -8,6 +8,8 @@
 
     <application
         android:label="Noćni sat"
+        android:icon="@drawable/ic_nocnisat"
+        android:roundIcon="@drawable/ic_nocnisat"
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:allowBackup="false">
 
